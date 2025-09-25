@@ -1,0 +1,58 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 30px 0px;
+}
+
+.effect {
+  height: 100%;
+  user-select: none;
+  cursor: move;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  height: 50px;
+}
+
+button {
+  margin: 30px;
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: gray;
+}
+
+/* .timeline-editor-cursor-area,
+.timeline-editor-cursor-top,
+.timeline-editor-time-area-interact,
+.timeline-editor-cursor {
+  pointer-events: none;
+} */
+.timer {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.tempo-settings {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.timelineData {
+  margin: 10px 0px;
+  padding: 10px;
+  text-align: left;
+  background: #202020;
+  color: white;
+}
